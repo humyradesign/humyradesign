@@ -6,12 +6,11 @@
 
 I started in graphic design, moved into strategic design, and travelled from Dhaka to Berlin.
 Now I'm a designer who also codes, so I can make my ideas playful and interactive.
+<br>
 
 <a href="https://humyradesign.framer.website"><img src="assets/btn-portfolio.svg" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/humyra-islam/"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></a> <a href="https://www.instagram.com/humyra.design/"><img src="assets/btn-instagram.svg" alt="Instagram"></a>
 
 <br>
-
----
 
 ## What I'm building
 
@@ -20,8 +19,6 @@ Now I'm a designer who also codes, so I can make my ideas playful and interactiv
 → **An agent for my Toolbox**: In the making.
 
 <br>
-
----
 
 ## What I'm experimenting with
 
@@ -33,15 +30,11 @@ Small games and animations, vibe coded with Claude Code.
 
 <br>
 
----
-
 ## Stats
 
 [![My GitHub streak](https://streak-stats.demolab.com/?user=humyradesign&mode=weekly&border_radius=8&background=FFF6F3&border=F6C1B5&stroke=F6C1B5&ring=E58FA6&fire=F09A7E&currStreakNum=4A3438&sideNums=4A3438&currStreakLabel=B85C78&sideLabels=4A3438&dates=8A7075)](https://git.io/streak-stats)
 
 <br>
-
----
 
 ## Tech Stack
 
@@ -49,8 +42,6 @@ Small games and animations, vibe coded with Claude Code.
 **Code**: Claude Code · HTML5 · CSS3
 
 <br>
-
----
 
 ## Author
 
