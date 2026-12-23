@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Humyra
 
-<!--
-**humyrai/humyrai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Visual & Strategic Designer in Berlin, working across strategy, brand and UX/UI.
 
-Here are some ideas to get you started:
+## Toolbox
+For *half-formed* ideas and the people *shaping* them.
+A collection of design methods I use and keep coming back to.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Open toolbox](https://humyradesign.framer.website/toolbox)
+
+## Experiments
+Small games and animations I'm vibe coding with Claude Code.
+
+## Elsewhere
+[Portfolio](https://humyradesign.framer.website) · [LinkedIn](https://www.linkedin.com/in/humyra-islam/)
