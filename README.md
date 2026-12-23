@@ -4,7 +4,7 @@
 
 **Visual & Strategic Designer who codes**
 
-I started in graphic design, moved into strategic design, and travelled from Dhaka to Berlin.
+I started in graphic design, moved into strategic design.
 Now I'm a designer who also codes, so I can make my ideas playful and interactive.
 <br>
 
