@@ -6,7 +6,7 @@ Visual & Strategic Designer in Berlin, working across strategy, brand and UX/UI.
 For *half-formed* ideas and the people *shaping* them.
 A collection of design methods I use and keep coming back to.
 
-[Open toolbox](https://humyradesign.framer.website/toolbox)
+[Open my toolbox](https://humyradesign.framer.website/toolbox)
 
 ## Experiments
 Small games and animations I'm vibe coding with Claude Code.
