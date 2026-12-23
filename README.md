@@ -5,7 +5,6 @@
 **Visual & Strategic Designer who codes**
 
 I started in graphic design, moved into strategic design, and travelled from Dhaka to Berlin.
-
 Now I'm a designer who also codes, so I can make my ideas playful and interactive.
 
 <a href="https://humyradesign.framer.website"><img src="assets/btn-portfolio.svg" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/humyra-islam/"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></a> <a href="https://www.instagram.com/humyra.design/"><img src="assets/btn-instagram.svg" alt="Instagram"></a>
